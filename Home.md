@@ -1,6 +1,6 @@
 # Welcome to the TomoBEAR wiki!
 
-![TomoBEAR Social Media Logo Image](https://github.com/ArtsemiY/TomoBEAR-test/images/TomoBEAR_gitlogo.png)
+![TomoBEAR Social Media Logo Image](https://github.com/ArtsemiY/TomoBEAR-test/blob/main/images/TomoBEAR_gitlogo.png)
 
 <u>**B**</u>asics for cryo-<u>**E**</u>lectron <u>**tomo**</u>graphy and <u>**A**</u>utomated <u>**R**</u>econstruction (**TomoBEAR**) is a configurable and customizable open-source MATLAB software package developed for automated large-scale parallelized cryo-electron tomography (cryo-ET) data processing.
 
